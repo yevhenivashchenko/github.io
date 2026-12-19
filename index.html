@@ -36,7 +36,7 @@
       line-height: 1.6;
       color: var(--text);
       background-color: var(--bg);
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
       padding: 40px 20px 80px;
       font-size: 15px;
@@ -56,7 +56,7 @@
       display: flex;
       align-items: center;
       gap: 24px;
-      margin-bottom: 36px;
+      margin-bottom: 32px;
     }
 
     .avatar {
@@ -96,6 +96,13 @@
       border-bottom: 1px solid var(--border);
     }
 
+    h3 {
+      font-size: 15.5px;
+      font-weight: 600;
+      margin: 22px 0 10px;
+      color: var(--text);
+    }
+
     p {
       margin: 0 0 14px;
     }
@@ -105,41 +112,57 @@
       padding-left: 20px;
     }
 
+    ul ul {
+      margin: 6px 0 4px;
+    }
+
     li {
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
-    .year {
-      font-weight: 600;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-      margin-right: 6px;
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 24px 0;
     }
 
-    .tags {
+    .badges {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-top: 8px;
+      margin: 10px 0 14px;
+      align-items: center;
     }
 
-    .tag {
-      background: var(--badge-bg);
+    .badges a {
+      display: inline-flex;
+      line-height: 0;
+    }
+
+    .badges img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 3px;
+    }
+
+    .hubspot-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 20px;
+      align-items: center;
+    }
+
+    .hubspot-grid img {
+      width: 280px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
       border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 2px 8px;
-      font-size: 12.5px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 12px 24px;
     }
 
     .embed-wrap {
-      margin-top: 10px;
+      margin-top: 14px;
       border: 1px solid var(--border);
       border-radius: 8px;
       overflow: hidden;
@@ -187,11 +210,12 @@
     <img src="https://github.com/yevhenivashchenko.png" alt="Yevhen Ivashchenko" class="avatar">
     <div class="header-info">
       <h1>Yevhen Ivashchenko</h1>
-      <p class="subtitle">Software Engineering Mentor · Data Science &amp; ML · Competitive Programming</p>
+      <p class="subtitle">Data Scientist · Machine Learning Engineer · Software Engineering Mentor</p>
       <div class="links">
         <a href="https://github.com/yevhenivashchenko" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.hackerearth.com/@yevhenivashchenko7/" target="_blank" rel="noopener">HackerEarth</a>
         <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener">HackerRank</a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener">LeetCode</a>
         <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener">CodeChef</a>
         <a href="mailto:your@email.com">Email</a>
       </div>
@@ -200,44 +224,138 @@
 
   <main>
     <section>
-      <p>
-        I am a programming teacher, mentor, and engineer based in Ukraine. I focus on software engineering,
-        data science, machine learning systems, and AI workflows (prompt engineering, agent skills, and MCP).
-        Previously, I worked as a game designer, brand identity designer, and UI/UX designer.
-      </p>
-      <p>
-        Every day I practice competitive programming and algorithmic problem-solving while building
-        personal ML pipelines and educational content on algorithms and data structures.
-      </p>
-    </section>
+      <h2>Hi there 👋</h2>
+      <div class="badges">
+        <a href="https://www.codewars.com/users/yevhenivashchenko" target="_blank" rel="noopener">
+          <img src="https://www.codewars.com/users/yevhenivashchenko/badges/large" alt="Codewars Profile">
+        </a>
+      </div>
 
-    <section>
-      <h2>Projects &amp; Work</h2>
+      <h2>🚀 Bio &amp; Background</h2>
       <ul>
-        <li>
-          <strong>TypeAI &amp; PredictR</strong> — personal engineering projects exploring AI systems and predictive modeling.
+        <li><strong>Role &amp; Specialization:</strong> Data Scientist and Machine Learning Engineer.</li>
+        <li><strong>Core Technologies:</strong> Python, R, SQL, Mathematics, and Statistics. Currently studying Algorithms, Data Structures, and Machine Learning Algorithms.</li>
+        <li><strong>Core Libraries &amp; Frameworks:</strong> NumPy, PyTorch, Pandas, TensorFlow, Scikit-Learn.</li>
+        <li><strong>Additional Technologies:</strong> APIs, REST API, Model Context Protocol (MCP).</li>
+        <li><strong>Secondary Technologies (explored early in my career while learning the fundamentals of programming):</strong> [C++, Java, Go, Rust, Ruby]</li>
+        <li><strong>Projects:</strong> TypeAI and PredictR.</li>
+        <li><strong>Open Source:</strong> Volunteer contributions to various open-source projects.</li>
+        <li><strong>Content Creation:</strong> Creator of a dedicated channel featuring my own course on Algorithms and Data Structures.</li>
+        <li><strong>Interests &amp; Additional Expertise:</strong>
+          <ul>
+            <li>Digital entrepreneurship, digital product development, digitalization, open source, and indie hacking.</li>
+            <li>Investments, fundraising, and crowdfunding.</li>
+            <li>Design, concept design, narrative design, and brand identity.</li>
+            <li>Game development and game mechanics analysis.</li>
+            <li>Business communication and English language learning.</li>
+          </ul>
         </li>
-        <li>
-          <strong>End-to-End ML Pipeline</strong> — Python machine learning workflow integrating NumPy, Pandas, Scikit-Learn, PyTorch, and TensorFlow.
-        </li>
-        <li>
-          <strong>Algorithms &amp; Data Structures Course</strong> — educational series and short-form explainers (starting with sorting algorithms like Bubble Sort).
-        </li>
-        <li>
-          <strong>Educational Platform Architecture</strong> — designing gamified learning loops, interactive code sandboxes, and verifiable skill transcripts.
-        </li>
+      </ul>
+
+      <h3>My Positioning</h3>
+      <ul>
+        <li><strong>Machine Learning &amp; Backend:</strong> Focused on data modeling, scalable backend systems, and competitive programming. Turning raw data into production intelligence.</li>
+        <li><strong>Mathematics &amp; Algorithms:</strong> Math Ambassador passionate about mathematics, algorithms, and analytical thinking, viewing math as the universal language behind complex systems, innovation, and technology.</li>
+        <li><strong>Programming &amp; Development:</strong> Programming Evangelist with expertise across Python, Go, Rust, C++, Java, Ruby, R, SQL, and modern Deep Learning frameworks, dedicated to building, teaching, and applying technology to real-world challenges.</li>
+        <li><strong>Digital Entrepreneurship:</strong> Advocate of Digital Entrepreneurship and Code Monetization, bridging software engineering with business to create scalable products, sustainable innovation, and economic value.</li>
+        <li><strong>Design &amp; Experience:</strong> Human-Centered Technology Enthusiast with experience in UI/UX, branding, identity systems, concept design, and game design, combining psychology and design thinking to create impactful user experiences.</li>
+        <li><strong>Vision &amp; Innovation:</strong> Technology Visionary exploring the intersection of engineering, mathematics, AI, psychology, finance, design, and entrepreneurship to understand how emerging technologies transform industries and society.</li>
       </ul>
     </section>
 
     <section>
-      <h2>Competitive Programming &amp; Stats</h2>
+      <h2>🛠️ Tech Stack &amp; Tools</h2>
       <ul>
-        <li><span class="year">LeetCode</span> 200+ active days streak; working toward Knight &amp; Guardian badges.</li>
-        <li><span class="year">HackerRank</span> Certifications in Software Engineer, Software Engineer Intern, and SQL (Advanced). Gold badge in SQL; Silver in 30 Days of Code.</li>
-        <li><span class="year">CodeChef</span> Diamond badge holder.</li>
-        <li><span class="year">HackerEarth</span> Top 1% in Data Structure &amp; Top 1% in Algorithms · 25,230 Points · 840 Problems Solved · 986 Solutions Submitted[span_2](start_span)[span_2](end_span).</li>
-        <li><span class="year">Coddy</span> Level 29 · 39-day streak · 46,260 XP · Elite League.</li>
+        <li><strong>Languages:</strong> Python, SQL, R, C++, Rust, Go, Ruby</li>
+        <li><strong>Frameworks/Libs:</strong> PyTorch, TensorFlow, Pandas, NumPy</li>
       </ul>
+      <div class="badges">
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-HackerRank-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="HackerRank"></a>
+        <a href="https://www.hackerrank.com/results/projecteuler/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/ProjectEuler+--Rank-1934-2EC474?style=flat-square&logo=hackerrank&logoColor=white" alt="ProjectEuler+ Rank"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=LeetCode&logoColor=black" alt="LeetCode"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Solved-2900%2F3991-FFA116?style=flat-square" alt="Solved Problems"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Max%20Streak-200%20Days-FFA116?style=flat-square" alt="Max Streak"></a>
+      </div>
+    </section>
+
+    <section>
+      <h2>🏆 HackerRank Certificates</h2>
+      <div class="badges">
+        <a href="https://www.hackerrank.com/certificates/30acbe4e5f5a" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Software_Engineer-2EC47A?style=flat-square&logo=HackerRank&logoColor=white" alt="Software Engineer Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/be7e54b3a44c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Software_Engineer_Intern-2EC47A?style=flat-square&logo=HackerRank&logoColor=white" alt="Software Engineer Intern Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/732482fa0cc2" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-SQL_(Advanced)-2EC47A?style=flat-square&logo=HackerRank&logoColor=white" alt="SQL (Advanced) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/01370151ce0f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-REST_API_(Intermediate)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="REST API (Intermediate) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/7843c637b0be" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Problem_Solving_(Intermediate)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="Problem Solving (Intermediate) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/dbca3e83d7db" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-R_(Intermediate)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="R (Intermediate) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/f05be77fe97f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Python_(Basic)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="Python (Basic) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/6ef89dec4d78" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Go_(Intermediate)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="Go (Intermediate) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/e21d295e5f3b" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-SQL_(Intermediate)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="SQL (Intermediate) Certificate"></a>
+        <a href="https://www.hackerrank.com/certificates/c45fbc13c95b" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Java_(Basic)-2EC474?style=flat-square&logo=HackerRank&logoColor=white" alt="Java (Basic) Certificate"></a>
+      </div>
+
+      <h2>⚡ LeetCode Badges &amp; Medals</h2>
+      <div class="badges">
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Study_Plan-Top_100_Liked-00b8a3?style=flat-square&logo=LeetCode&logoColor=black" alt="Top 100 Liked"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Study_Plan-Top_Interview_150-00b8a3?style=flat-square&logo=LeetCode&logoColor=black" alt="Top Interview 150"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Study_Plan-Top_SQL_50-00b8a3?style=flat-square&logo=LeetCode&logoColor=black" alt="Top SQL 50"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Study_Plan-LeetCode_75-00b8a3?style=flat-square&logo=LeetCode&logoColor=black" alt="LeetCode 75"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Competition-Architecture_Design-ff375f?style=flat-square&logo=LeetCode&logoColor=black" alt="Architecture Design"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Competition-Algorithm_Design-2775ca?style=flat-square&logo=LeetCode&logoColor=black" alt="Algorithm Design"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Competition-Mathematical_(Active)-f0ad4e?style=flat-square&logo=LeetCode&logoColor=black" alt="Mathematical Active"></a>
+        <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Competition-Data_Navigator-5cb85c?style=flat-square&logo=LeetCode&logoColor=black" alt="Data Navigator"></a>
+      </div>
+
+      <h2>🌟 HackerRank Skill Badges</h2>
+      <div class="badges">
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Problem%20Solving-★★★★★_(Gold)-F5B800?style=flat-square&logo=HackerRank&logoColor=white" alt="Problem Solving 5 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%2B%2B-★★★★★_(Gold)-F5B800?style=flat-square&logo=C%2B%2B&logoColor=white" alt="C++ 5 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Java-★★★★★_(Gold)-F5B800?style=flat-square&logo=OpenJDK&logoColor=white" alt="Java 5 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-★★★★★_(Gold)-F5B800?style=flat-square&logo=Python&logoColor=white" alt="Python 5 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sql-★★★★★-F5B800?style=flat-square&logo=PostgreSQL&logoColor=white" alt="Sql 5 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Ruby-★★★★☆_(Silver)-959595?style=flat-square&logo=Ruby&logoColor=white" alt="Ruby 4 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/30%20Days%20of%20Code-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_(Gold)-F58800?style=flat-square&logo=HackerRank&logoColor=white" alt="30 Days of Code 5 Stars"></a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/10%20Days%20of%20Statistics-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_(Gold)-F58800?style=flat-square&logo=HackerRank&logoColor=white" alt="10 Days of Statistics 5 Stars"></a>
+      </div>
+
+      <h2>▣ Hugging Face Certificates</h2>
+      <div class="badges">
+        <a href="https://drive.google.com/file/d/1M0IYgw8hENz30h5zDTwh3N2BV30sv85L/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Hugging_Face-LLM_Post_Training:_Unit_1_(SFT)-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="LLM Post Training Unit 1 SFT"></a>
+        <a href="https://drive.google.com/file/d/1_Ci_pb0vk65QhuXZD9i7JgPC-mfGZcaN/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Hugging_Face-LLM_Post_Training:_Unit_3_(Preference_Alignment)-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="LLM Post Training Unit 3 Preference Alignment"></a>
+        <a href="https://drive.google.com/file/d/1svF57kzK9A2wpCqZgVho9caKyY-a52_o/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Hugging_Face-LLM_Post_Training:_Unit_4_(Vision_Language_Models)-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="LLM Post Training Unit 4 Vision Language Models"></a>
+        <a href="https://drive.google.com/file/d/1ebbEXmRFNe1lGo2rmPN9g-yyZmuMlXK7/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Hugging_Face-The_LLM_Course:_Fundamentals_of_LLMs-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="The LLM Course Fundamentals of LLMs"></a>
+        <a href="https://drive.google.com/file/d/1RROov1Cd-ursUOl61zZfB8v0pEs7W9zA/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Hugging_Face-The_LLM_Course:_Fine--tuning_Language_Models-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="The LLM Course Fine-tuning Language Models"></a>
+        <a href="https://drive.google.com/file/d/1MTrglrlmJsyHZ-BUDrAV80Y503bo1Cc3/view?usp=sharing" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Hugging_Face-Agents_Course:_Unit_1_(Fundamentals_of_Agents)-FFD21E?style=flat-square&logo=HuggingFace&logoColor=black" alt="Hugging Face Agents Course Unit 1 Fundamentals of Agents"></a>
+      </div>
+
+      <h2>🏅 Kaggle Courses</h2>
+      <div class="badges">
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intro-to-programming" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intro_to_Programming-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intro to Programming"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/python" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Python-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Python"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intro-to-machine-learning" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intro_to_Machine_Learning-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intro to Machine Learning"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/pandas" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Pandas-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Pandas"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intermediate-machine-learning" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intermediate_Machine_Learning-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intermediate Machine Learning"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/feature-engineering" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Feature_Engineering-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Feature Engineering"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intro-to-sql" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intro_to_SQL-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intro to SQL"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/advanced-sql" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Advanced_SQL-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Advanced SQL"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intro-to-deep-learning" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intro_to_Deep_Learning-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intro to Deep Learning"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/computer-vision" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Computer_Vision-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Computer Vision"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/data-cleaning" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Data_Cleaning-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Data Cleaning"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intro-to-ai-ethics" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intro_to_AI_Ethics-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intro to AI Ethics"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/machine-learning-explainability" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Machine_Learning_Explainability-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Machine Learning Explainability"></a>
+        <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intro-to-game-ai-and-reinforcement-learning" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Kaggle-Intro_to_Game_AI_and_Reinforcement_Learning-20beff?style=flat-square&logo=Kaggle&logoColor=white" alt="Intro to Game AI and Reinforcement Learning"></a>
+      </div>
+
+      <h2>HackerEarth Achievements — <a href="https://www.hackerearth.com/@yevhenivashchenko7/" target="_blank" rel="noopener">www.hackerearth.com/@yevhenivashchenko7</a></h2>
+      <div class="badges">
+        <img src="https://img.shields.io/badge/Global_Level_7_Demigod_(25000_pts)-7928CA?style=flat-square&logo=hackerearth&logoColor=white" alt="Global Level 7 Demigod">
+        <img src="https://img.shields.io/badge/Algorithms_6_Stars-E65100?style=flat-square&logo=hackerearth&logoColor=white" alt="Algorithms 6 Stars">
+        <img src="https://img.shields.io/badge/Data_Structures_6_Stars-E65100?style=flat-square&logo=hackerearth&logoColor=white" alt="Data Structures 6 Stars">
+        <img src="https://img.shields.io/badge/Math_5_Stars-FB8C00?style=flat-square&logo=hackerearth&logoColor=white" alt="Math 5 Stars">
+        <img src="https://img.shields.io/badge/Basic_Programming_5_Stars-FB8C00?style=flat-square&logo=hackerearth&logoColor=white" alt="Basic Programming 5 Stars">
+        <img src="https://img.shields.io/badge/C++_language_Level_1-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++ language Level 1">
+        <img src="https://img.shields.io/badge/Python_language_Level_1-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python language Level 1">
+        <img src="https://img.shields.io/badge/Java_language_Level_1-007396?style=flat-square&logo=java&logoColor=white" alt="Java language Level 1">
+      </div>
       <div class="embed-wrap">
         <iframe
           src="https://www.hackerearth.com/@yevhenivashchenko7/embed/"
@@ -247,44 +365,264 @@
           loading="lazy"
         ></iframe>
       </div>
-    </section>
 
-    <section>
-      <h2>Selected Certifications</h2>
-      <div class="grid-2">
-        <ul>
-          <li><span class="year">2026</span> <strong>LangChain Academy</strong> — 13 certificates (LangChain, LangGraph, Deep/Ambient Agents, LangSmith).</li>
-          <li><span class="year">2026</span> <strong>IBM / Cognitive Class</strong> — Deep Learning Essentials, Statistics 101, Data Science 101, R &amp; SQL.</li>
-          <li><span class="year">2026</span> <strong>MongoDB University</strong> — 14 Credly badges (Vector Search, Schema Design, Aggregation, AI Agents).</li>
-          <li><span class="year">2026</span> <strong>The Linux Foundation</strong> — 10 Credly credentials (LFS101, LFS147, LFS157, LFS158, etc.).</li>
-        </ul>
-        <ul>
-          <li><span class="year">2026</span> <strong>EF SET English</strong> — CEFR C2 Proficient (75/100 overall; Reading 87/100).</li>
-          <li><span class="year">2026</span> <strong>Hugging Face</strong> — smol course (LLM Post Training: Unit 3 Preference Alignment).</li>
-          <li><span class="year">2026</span> <strong>FUN Open Badges</strong> — Machine Learning in Python with scikit-learn.</li>
-          <li><span class="year">2026</span> <strong>OpenLearn &amp; HP LIFE</strong> — 18 Statements of Participation &amp; Data Science certificate.</li>
-        </ul>
+      <h2>🏆 OpenAI Academy — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://academy.openai.com/home/courses/my-courses" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/OpenAI-Academy-3776AB?style=flat-square&logo=openai" alt="OpenAI"></a>
+        <a href="https://academy.openai.com/home/certificate/npgbyreus8" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/AI%20Foundations-blue?style=flat-square" alt="AI Foundations"></a>
+        <a href="https://academy.openai.com/home/certificate/dayv3p20mq" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Applied%20AI%20Foundations-blue?style=flat-square" alt="Applied AI Foundations"></a>
+        <a href="https://academy.openai.com/home/certificate/aj403q6bvh" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Agents%20and%20Workflows-blue?style=flat-square" alt="Agents and Workflows"></a>
       </div>
-    </section>
 
-    <section>
-      <h2>Tech Stack</h2>
-      <div class="tags">
-        <span class="tag">Python</span>
-        <span class="tag">R</span>
-        <span class="tag">SQL</span>
-        <span class="tag">NumPy</span>
-        <span class="tag">Pandas</span>
-        <span class="tag">Scikit-Learn</span>
-        <span class="tag">PyTorch</span>
-        <span class="tag">TensorFlow</span>
-        <span class="tag">Docker</span>
-        <span class="tag">Kubernetes</span>
-        <span class="tag">AWS</span>
-        <span class="tag">Linux</span>
-        <span class="tag">REST API</span>
-        <span class="tag">MCP</span>
-        <span class="tag">Git</span>
+      <h2>🏆 IBM Badges — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://www.credly.com/badges/5e58bba1-db54-41cc-b923-0181daf89e21/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Cloud%20Computing%20Fundamentals-blue?style=flat-square&logo=credly" alt="Cloud Computing Fundamentals"></a>
+        <a href="https://www.credly.com/badges/cf6bc675-ccee-4c97-b058-34a3da5c0057/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data%20Classification-blue?style=flat-square&logo=credly" alt="Data Classification"></a>
+        <a href="https://www.credly.com/badges/c28f00f4-2d55-40ad-9331-cdca107010fc/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data%20Collection%20and%20Analysis-blue?style=flat-square&logo=credly" alt="Data Collection and Analysis"></a>
+        <a href="https://www.credly.com/badges/76ef40a2-281e-40c7-9945-78d7a5d71c9f/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data%20Fundamentals-blue?style=flat-square&logo=credly" alt="Data Fundamentals"></a>
+        <a href="https://www.credly.com/badges/493961d1-5332-452d-b208-f7e9733a1fad/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data%20Preparation%20for%20Analysis-blue?style=flat-square&logo=credly" alt="Data Preparation for Analysis"></a>
+        <a href="https://www.credly.com/badges/7b3a45ad-ce16-4134-8b06-5006c827d87c/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data%20Visualization%20and%20Presentation-blue?style=flat-square&logo=credly" alt="Data Visualization and Presentation"></a>
+        <a href="https://www.credly.com/badges/f6f65ca7-7f94-489d-8900-b18e2863a493/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Explore%20Emerging%20Tech-blue?style=flat-square&logo=credly" alt="Explore Emerging Tech"></a>
+        <a href="https://www.credly.com/badges/c6fe04a6-1276-4364-bc9c-5a553c341219/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Getting%20Started%20with%20Generative%20AI-blue?style=flat-square&logo=credly" alt="Getting Started with Generative AI"></a>
+        <a href="https://www.credly.com/badges/c37a1f8e-6a18-41f4-bea7-e49b6ea948e9/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Introduction%20to%20Inferential%20and%20Descriptive%20Statistics-blue?style=flat-square&logo=credly" alt="Introduction to Inferential and Descriptive Statistics"></a>
+        <a href="https://www.credly.com/badges/4a179b77-4c86-457d-ade0-f3b52d4ee343" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Deep%20Learning%20Essentials-blue?style=flat-square&logo=credly" alt="Deep Learning Essentials"></a>
+        <a href="https://www.credly.com/badges/c10c3ab9-26a7-4810-a77f-0a536d5404bc" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Statistics%20101-blue?style=flat-square&logo=credly" alt="Statistics 101"></a>
+        <a href="https://www.credly.com/badges/19ab6ec9-024f-41d3-91de-5802d6499d83" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data%20Science%20Foundations%20--%20Level%201-blue?style=flat-square&logo=credly" alt="Data Science Foundations - Level 1"></a>
+        <a href="https://www.credly.com/badges/63cb3172-5d99-41be-9135-66da632cd11c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-R%20for%20Data%20Science-blue?style=flat-square&logo=credly" alt="R for Data Science"></a>
+        <a href="https://www.credly.com/badges/4febde95-5f61-47c7-928a-3af9b35b5dcc" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Machine%20Learning%20with%20R%20--%20Level%201-blue?style=flat-square&logo=credly" alt="Machine Learning with R - Level 1"></a>
+      </div>
+
+      <h2>Linux Foundation Badges — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://www.credly.com/badges/d52b38ae-9a2f-44e3-ae4d-4b6251906eaf/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFS101%3A%20Introduction%20to%20Linux-blue?style=flat-square&logo=credly" alt="LFS101"></a>
+        <a href="https://www.credly.com/badges/191439b3-8ffa-4903-b406-4a9e3615194e/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFEL1008%3A%20Migrating%20AI%20Workflows-blue?style=flat-square&logo=credly" alt="LFEL1008"></a>
+        <a href="https://www.credly.com/badges/448021ee-c9bd-4dd9-8635-92a474b201ff/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFEL1011%3A%20OpenAPI%20Fundamentals-blue?style=flat-square&logo=credly" alt="LFEL1011"></a>
+        <a href="https://www.credly.com/badges/6d16272e-6b08-4ff8-81d4-eda73b7bc190/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFEL1012%3A%20Secure%20AI%2FML%20Dev-blue?style=flat-square&logo=credly" alt="LFEL1012"></a>
+        <a href="https://www.credly.com/badges/b4fefde5-3ec5-4797-a043-a96014c3752f/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFS147%3A%20Kubeflow%20Toolkits-blue?style=flat-square&logo=credly" alt="LFS147"></a>
+        <a href="https://www.credly.com/badges/fd81bc2f-f430-44f5-b85a-f312629ae705/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFS157%3A%20Serverless%20Kubernetes-blue?style=flat-square&logo=credly" alt="LFS157"></a>
+        <a href="https://www.credly.com/badges/9a10bda8-abe9-41cf-960f-abcf34ec5c9d/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFS158%3A%20Intro%20to%20Kubernetes-blue?style=flat-square&logo=credly" alt="LFS158"></a>
+        <a href="https://www.credly.com/badges/120095bf-2333-4b8a-96c2-0cde8443bf06/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFEL1004%3A%20Auth%20Web%2FAPI-blue?style=flat-square&logo=credly" alt="LFEL1004"></a>
+        <a href="https://www.credly.com/badges/72266d87-4aec-49dc-9533-fda6d4dcef2c/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFEL1002%3A%20Rust%20Getting%20Started-blue?style=flat-square&logo=credly" alt="LFEL1002"></a>
+        <a href="https://www.credly.com/badges/567989d6-ab46-49a8-a466-5ce6713b5b53/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFS116%3A%20PyTorch%20%26%20Deep%20Learning-blue?style=flat-square&logo=credly" alt="LFS116"></a>
+      </div>
+
+      <h2>CodeChef Badges &amp; Certificates</h2>
+      <div class="badges">
+        <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Problem%20Solver--Diamond-blue?style=flat-square&logo=codechef&logoColor=white" alt="Problem Solver - Diamond Badge"></a>
+        <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Daily%20Streak--Diamond%20(100d)-blue?style=flat-square&logo=codechef&logoColor=white" alt="Daily Streak - Diamond Badge"></a>
+        <a href="https://www.codechef.com/certificates/public/3775d3f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Practice%20Rust-orange?style=flat-square&logo=codechef&logoColor=white" alt="Practice Rust Certificate"></a>
+        <a href="https://www.codechef.com/certificates/public/a36188c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Practice%20Go-orange?style=flat-square&logo=codechef&logoColor=white" alt="Practice Go Certificate"></a>
+      </div>
+
+      <h3>CodeChef Skill Tests</h3>
+      <div class="badges">
+        <a href="https://drive.google.com/file/d/1IxaAouTJu2DhE7PqQmwp5sdYZ_dIom4J/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-C++_96%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="C++ Skill Test"></a>
+        <a href="https://drive.google.com/file/d/1ACXE5XLFf-2VmA1dze8jDtPZvYKRek-0/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Operating_Systems_100%25-brightgreen?style=flat-square&logo=codechef&logoColor=white" alt="Operating Systems Skill Test"></a>
+        <a href="https://drive.google.com/file/d/1EOtobQ8EUlnOs53Uj9hGRQy6dxSafZUQ/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Python_83%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Python Skill Test"></a>
+        <a href="https://drive.google.com/file/d/1f1Rbqfy2HXXFe_Ic9FOInCW5Bc98vuIS/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Computer_Networking_80%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Computer Networking Skill Test"></a>
+        <a href="https://drive.google.com/file/d/1t4INKSjtsHVjGZkTjRa3v5bNz_7DYYaw/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Advanced%20C++%2093%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Advanced C++ Skill Test"></a>
+        <a href="https://drive.google.com/file/d/1tlhqQq8Tac2HaFNJejhAfejuva7rNIcb/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-DSA%20with%20Python%2095%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Data Structures and Algorithms with Python Skill Test"></a>
+        <a href="https://drive.google.com/file/d/1cp2ogvW6t3_1IuBs6c1GUHWkeTrs_pTM/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Java_93%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Java Skill Test"></a>
+      </div>
+
+      <h2>🎓 University of Helsinki — Elements of AI</h2>
+      <div class="badges">
+        <a href="https://certificates.mooc.fi/validate/rxanx4erbcj" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/University_of_Helsinki-Elements_of_AI_(2_ECTS)-0055A5?style=flat-square" alt="Elements of AI Certificate"></a>
+      </div>
+
+      <h2>🎓 HP LIFE — Data Science &amp; Analytics</h2>
+      <div class="badges">
+        <a href="https://www.life-global.org/certificate/c573be7b-9c98-45b9-9c7b-c9bca0cff926" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HP_LIFE-Data_Science_%26_Analytics_(2026)-blue?style=flat-square&logo=hp&logoColor=white" alt="Data Science & Analytics Certificate"></a>
+      </div>
+
+      <h2>🎓 OpenLearn Badges — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://navigatr.app/profile/21639/yevhen-ivashchenko/badge/4130/mathematics-for-science-and-technology" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/OpenLearn-Mathematics_for_Science_and_Technology-blue?style=flat-square&logo=open-access" alt="Mathematics for Science and Technology"></a>
+        <a href="https://navigatr.app/profile/21639/yevhen-ivashchenko/badge/4556/teaching-mathematics" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/OpenLearn-Teaching_Mathematics-blue?style=flat-square&logo=open-access" alt="Teaching Mathematics"></a>
+      </div>
+
+      <h2>🗄️ MongoDB Academy — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://www.credly.com/badges/35850e70-7a04-4d01-83bf-d5c6f77041ef" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Building_AI--Powered_Search-blue?style=flat-square&logo=credly" alt="Building AI-Powered Search"></a>
+        <a href="https://www.credly.com/badges/538eb9fa-98fc-4af4-9232-9ef35567d898" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Schema_Design_Patterns-blue?style=flat-square&logo=credly" alt="Schema Design Patterns"></a>
+        <a href="https://www.credly.com/badges/658b465a-2f5e-4d60-a97a-4c959bf4c079" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Advanced_Schema_Design-blue?style=flat-square&logo=credly" alt="Advanced Schema Design"></a>
+        <a href="https://www.credly.com/go/4TSApKPA" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Data_Resilience-blue?style=flat-square&logo=credly" alt="Data Resilience"></a>
+        <a href="https://www.credly.com/go/enGxwEdG" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Retrieval_Evaluation-blue?style=flat-square&logo=credly" alt="Retrieval Evaluation"></a>
+        <a href="https://www.credly.com/go/Tv4t1dIa" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Agility_and_Velocity-blue?style=flat-square&logo=credly" alt="Agility and Velocity"></a>
+        <a href="https://www.credly.com/go/ql6BKBja" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Reliability_and_Availability-blue?style=flat-square&logo=credly" alt="Reliability and Availability"></a>
+        <a href="https://www.credly.com/go/QiL04o8E" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Scale_and_Adapt-blue?style=flat-square&logo=credly" alt="Scale and Adapt"></a>
+        <a href="https://www.credly.com/badges/03d3eb19-5306-48c4-a606-747830a9e2cb" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Vector_Search_Performance-blue?style=flat-square&logo=credly" alt="Vector Search Performance"></a>
+        <a href="https://www.credly.com/go/zQGQ8zAU" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Observability_for_AI_Agents-blue?style=flat-square&logo=credly" alt="Observability for AI Agents"></a>
+        <a href="https://www.credly.com/badges/5f5f0711-425e-4b0b-bfef-322b0e790cbf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Aggregation_Fundamentals-blue?style=flat-square&logo=credly" alt="Aggregation Fundamentals"></a>
+        <a href="https://www.credly.com/badges/5665f93f-f512-493a-9500-867c5135b11a" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Sharding_Strategies-blue?style=flat-square&logo=credly" alt="Sharding Strategies"></a>
+        <a href="https://www.credly.com/badges/909ba0e8-b4d7-4daf-af1d-ecab57eb86b9" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Optimizing_Performance-blue?style=flat-square&logo=credly" alt="Optimizing Performance"></a>
+        <a href="https://www.credly.com/badges/49170490-57f0-45d2-b820-948eb2f5bcea" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Search_with_MongoDB-blue?style=flat-square&logo=credly" alt="Search with MongoDB"></a>
+      </div>
+
+      <h2>LangChain Academy Certificates — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://academy.langchain.com/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LangChain_Academy-Certificates-blue?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain Academy"></a>
+        <a href="https://academy.langchain.com/certificates/yrlx080djk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Quickstart:_dcode_Essentials-yrlx080djk-blue?style=flat-square&logo=python&logoColor=white" alt="Quickstart: dcode Essentials"></a>
+        <a href="https://academy.langchain.com/certificates/f6g8x71egg" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Foundation:_Introduction_to_Agent_Observability_%26_Evaluations-f6g8x71egg-blue?style=flat-square&logo=python&logoColor=white" alt="Foundation: Introduction to Agent Observability & Evaluations"></a>
+        <a href="https://academy.langchain.com/certificates/xdifdaxloe" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Project:_Deep_Research_with_LangGraph-xdifdaxloe-blue?style=flat-square&logo=python&logoColor=white" alt="Project: Deep Research with LangGraph"></a>
+        <a href="https://academy.langchain.com/certificates/gz0k2beqvl" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Project:_Ambient_Agents_with_LangGraph-gz0k2beqvl-blue?style=flat-square&logo=python&logoColor=white" alt="Project: Ambient Agents with LangGraph"></a>
+        <a href="https://academy.langchain.com/certificates/vmmoibczfd" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Foundation:_Introduction_to_Deep_Agents-vmmoibczfd-blue?style=flat-square&logo=python&logoColor=white" alt="Foundation: Introduction to Deep Agents"></a>
+        <a href="https://academy.langchain.com/certificates/fbd80rgwjd" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Foundation:_Building_Reliable_Agents-fbd80rgwjd-blue?style=flat-square&logo=python&logoColor=white" alt="Foundation: Building Reliable Agents"></a>
+        <a href="https://academy.langchain.com/certificates/n5cfdbio6e" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Foundation:_Introduction_to_LangGraph_--_Python-n5cfdbio6e-blue?style=flat-square&logo=python&logoColor=white" alt="Foundation: Introduction to LangGraph - Python"></a>
+        <a href="https://academy.langchain.com/certificates/6yha8pzq0k" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Quickstart:_LangChain_Essentials_--_Python-6yha8pzq0k-blue?style=flat-square&logo=python&logoColor=white" alt="Quickstart: LangChain Essentials - Python"></a>
+        <a href="https://academy.langchain.com/certificates/d4ykrbhbgz" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Quickstart:_LangSmith_Essentials-d4ykrbhbgz-blue?style=flat-square&logo=python&logoColor=white" alt="Quickstart: LangSmith Essentials"></a>
+        <a href="https://academy.langchain.com/certificates/ir2ceqwpr1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Foundation:_Introduction_to_LangSmith_Deployment-ir2ceqwpr1-blue?style=flat-square&logo=python&logoColor=white" alt="Foundation: Introduction to LangSmith Deployment"></a>
+        <a href="https://academy.langchain.com/certificates/l1rcxz5vju" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Quickstart:_LangSmith_Fleet-l1rcxz5vju-blue?style=flat-square&logo=python&logoColor=white" alt="Quickstart: LangSmith Fleet"></a>
+        <a href="https://academy.langchain.com/certificates/qt0h9rgt4j" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Foundation:_Monitoring_Production_Agents-qt0h9rgt4j-blue?style=flat-square&logo=python&logoColor=white" alt="Foundation: Monitoring Production Agents"></a>
+        <a href="https://academy.langchain.com/certificates/qqzzsf6ohz" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Quickstart:_Autonomous_Agent_Improvement-qqzzsf6ohz-blue?style=flat-square&logo=python&logoColor=white" alt="Quickstart: Autonomous Agent Improvement"></a>
+      </div>
+
+      <h2>🔹 Databricks Courses — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://drive.google.com/file/d/1ZHiEOKXZLbXNPgcDzFoVeFqlPpAKuF1n/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Databricks-Fundamentals-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Fundamentals"></a>
+        <a href="https://drive.google.com/file/d/1aosPRd_rzxytKfm1pyf7IIAaRA2-qSTA/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Databricks-Get%20Started%20with%20Data%20Engineering-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Get Started with Data Engineering"></a>
+        <a href="https://drive.google.com/file/d/1xy_qu0ptapQJ7VqCiLIGPEPr2GSbT8Ya/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Databricks-Get%20Started%20with%20Machine%20Learning-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Get Started with Machine Learning"></a>
+        <a href="https://drive.google.com/file/d/1wgQ8yocldkUuTAbxap_om8DYHdKgSMLj/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Databricks-Get%20Started%20for%20Generative%20AI-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Get Started for Generative AI"></a>
+        <a href="https://drive.google.com/file/d/1nHmpNchOYpSBDAMYQ7DF05nz7ri8ws0V/view?usp=sharing" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Databricks-Get%20Started%20with%20AI%20Agents-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Get Started with AI Agents"></a>
+      </div>
+
+      <h2>Forage Job Simulations — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://theforage.com/completion-certificates/SKZxezskWgmFjRvj9/Tcz8gTtprzAS4xSoK_SKZxezskWgmFjRvj9_6ad94fb83cc587a0a128f914_1792681877915_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/BCG_X-Data_Science-00875A?style=flat-square&logo=bcg&logoColor=white" alt="BCG X - Data Science"></a>
+        <a href="https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/smwfytX3mcLboA9bf_2sNmYuurxgpFYawco_6ad94fb83cc587a0a128f914_1792683887782_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Commonwealth_Bank-Intro_to_Data_Science-FFCC00?style=flat-square&logoColor=black" alt="Commonwealth Bank - Intro to Data Science"></a>
+        <a href="https://www.theforage.com/completion-certificates/tMjbs76F526fF5v3G/NjynCWzGSaWXQCxSX_tMjbs76F526fF5v3G_6ad94fb83cc587a0a128f914_1792685083989_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/British_Airways-Data_Science-D71921?style=flat-square&logo=britishairways&logoColor=white" alt="British Airways - Data Science"></a>
+        <a href="https://www.theforage.com/completion-certificates/nWHPnWj8YqGJh5kQB/8XSySTLv68WYeFhke_nWHPnWj8YqGJh5kQB_6ad94fb83cc587a0a128f914_1792707245305_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Blackbird-Software_Engineering-000000?style=flat-square&logoColor=white" alt="Blackbird - Software Engineering"></a>
+        <a href="https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/xv8eSGu7nksKNiCQj_2sNmYuurxgpFYawco_6ad94fb83cc587a0a128f914_1792706689364_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Commonwealth_Bank-Software_Engineering-FFCC00?style=flat-square&logoColor=black" alt="Commonwealth Bank - Software Engineering"></a>
+        <a href="https://www.theforage.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_6ad94fb83cc587a0a128f914_1792705953632_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HPE-Software_Engineering-01A982?style=flat-square&logo=hewlettpackardenterprise&logoColor=white" alt="HPE - Software Engineering"></a>
+        <a href="https://www.theforage.com/completion-certificates/prBZoAihniNijyD6d/oX6f9BbCL9kJDJzfg_prBZoAihniNijyD6d_6ad94fb83cc587a0a128f914_1792705147109_completion_certificate.pdf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Walmart_Global_Tech-Advanced_Software_Engineering-0071CE?style=flat-square&logo=walmart&logoColor=white" alt="Walmart Global Tech - Advanced Software Engineering"></a>
+      </div>
+
+      <h2>France Université Numérique (FUN) Courses — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://openbadgefactory.com/validator?id=cccd92884d755711787c2d7c956f170727db0835" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/FUN-Machine_learning_in_Python_with_scikit--learn_(2026)-0055A5?style=flat-square&logo=python&logoColor=white" alt="Machine learning in Python with scikit-learn (2026)"></a>
+        <a href="https://openbadgefactory.com/validator?id=8a68d57464d94c1ce7934b8a3bf66f6402edc591" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/FUN-Fondamentaux_pour_le_Big_Data_(2026)-0055A5?style=flat-square&logo=python&logoColor=white" alt="Fondamentaux pour le Big Data (2026)"></a>
+        <a href="https://openbadgefactory.com/validator?id=fa21cceaf290e35318d291c194dfd57e23daef5f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/FUN-Python_%3A_des_fondamentaux_aux_concepts_avanc%C3%A9s_(2026)-0055A5?style=flat-square&logo=python&logoColor=white" alt="Python : des fondamentaux aux concepts avancés du langage (2026)"></a>
+      </div>
+
+      <h2>Coddy Certificates — <a href="https://coddy.tech/user/yevhenivashchenko?via=share_profile" target="_blank" rel="noopener">Yevhen Ivashchenko</a></h2>
+      <p class="subtitle">Level 34 · 50 Streak · 81,048 Total XP · Elite Current league</p>
+
+      <h3>Data Scientist / Machine Learning</h3>
+      <div class="badges">
+        <a href="https://coddy.tech/certifications/BDLomH-r-sE8nD1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-R_Fundamentals-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy R Fundamentals"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-python-ZP9neU" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Python-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Python"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-python-C8r1xh" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Python%20Logic%20%26%20Flow-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Python Logic & Flow"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-sqlite-oRigJZ" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-SQLite%20Fundamentals-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy SQLite Fundamentals"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-sqlite-PcA4IJ" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-SQLite%20Beyond%20the%20Basics-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy SQLite Beyond the Basics"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-machine_learning-HW46bC" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Machine%20Learning%20Data%20and%20Plots-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Machine Learning Data and Plots"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-machine_learning-H964Gx" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Machine%20Learning%20Statistics%20for%20ML-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Machine Learning Statistics for ML"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-machine_learning-faJTgV" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Machine%20Learning%20Supervised%20Learning-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Machine Learning Supervised Learning"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-machine_learning-0MPAWW" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Machine%20Learning%20Unsupervised%20Learning-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Machine Learning Unsupervised Learning"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-path-data_science" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Data%20Scientist-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Data Scientist"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-r-ZSoD9l" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-R%20Logic%20%26%20Flow-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy R Logic & Flow"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-r-aBpCBn" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-R%20Object%20Oriented%20Programming-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy R Object Oriented Programming"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-python-XwYOnQ" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Python%20Object%20Oriented%20Programming-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Python Object Oriented Programming"></a>
+      </div>
+
+      <h3>Data Structures &amp; Algorithms</h3>
+      <div class="badges">
+        <a href="https://coddy.tech/certifications/BDLomH-NH6IGz" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Hash%20Tables%20%E2%80%93%20Data%20Structures%20Series%20%234-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Hash Tables"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-Tv9T1Q" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Linked%20List%20Data%20Structures%20Series%20%235-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Linked List"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-try7HX" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Doubly%20Linked%20List%20%E2%80%93%20Data%20Structures%20Series%20%236-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Doubly Linked List"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-Q1wcCN" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Heaps%20%26%20Priority%20Queues%20%E2%80%93%20Data%20Structures%20Series%20%237-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Heaps & Priority Queues"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-1F3mV8" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Tries%20%E2%80%93%20Data%20Structures%20Series%20%238-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Tries"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-HzodQy" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Graphs%20%E2%80%93%20Data%20Structures%20Series%20%239-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Graphs"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-YtQPOV" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-AVL%20Tree%20%E2%80%93%20Data%20Structures%20Series%20%2310-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy AVL Tree"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-oxNLH6" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Selection%20Sort%20DSA%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Selection Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-CayRsT" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Merge%20Sort%20DSA%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Merge Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-6HO2Ex" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Quick%20Sort%20DSA%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Quick Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-U37yF7" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Heap%20Sort%20DSA%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Heap Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-G2Cny1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Counting%20Sort%20DSA%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Counting Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-yHWQ6J" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Radix%20Sort%20DSA%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Radix Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-uKmAS3" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Breadth--First%20Search-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Breadth-First Search"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-dDpdF9" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Depth--First%20Search-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Depth-First Search"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-uDkljG" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Recursion%20Challenges-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Recursion Challenges"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-bpJGsF" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Dijkstra's%20Algorithm%20--%20Graph%20Algorithms-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Dijkstra's Algorithm"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-2h0WaV" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Bellman--Ford%20Algorithm%20--%20Graph%20Algorithms-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Bellman-Ford Algorithm"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-VRoRY5" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Topological%20Sort%20--%20Graph%20Algorithms-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Topological Sort"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-YssBFs" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Prim's%20Algorithm%20--%20Graph%20Algorithms-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Prim's Algorithm"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-N5bxO7" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Kruskal's%20Algorithm%20--%20Graph%20Algorithms-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Kruskal's Algorithm"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-wmZmtL" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Python%20Interview%20Series-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Python Interview Series"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-RjlcJW" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Coding%20Problems-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Coding Problems"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-cYPs2T" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Coding%20Problems%3A%20Volume%202-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Coding Problems Volume 2"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-path-dsa" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Data%20Structures%20%26%20Algorithms%20Learning%20Path-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy DSA Learning Path"></a>
+      </div>
+
+      <h3>Mathematics</h3>
+      <div class="badges">
+        <a href="https://coddy.tech/certifications/BDLomH-prealgebra-kJjqtH" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Pre--Algebra%20Numbers%20%26%20Operations-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Pre-Algebra Numbers & Operations"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-prealgebra-ltqGEN" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Pre--Algebra%20Factors%20%26%20Fractions-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Pre-Algebra Factors & Fractions"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-prealgebra-PCy0mK" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Pre--Algebra%20Decimals%2C%20Percents%20%26%20Ratios-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Pre-Algebra Decimals, Percents & Ratios"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-prealgebra-ljZuRP" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Pre--Algebra%20Expressions%20%26%20Data-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Pre-Algebra Expressions & Data"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-algebra_2-x5thHg" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Algebra%202%20Functions%20%26%20Transformations-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Algebra 2 Functions & Transformations"></a>
+      </div>
+
+      <h3>And Other</h3>
+      <div class="badges">
+        <a href="https://coddy.tech/certifications/BDLomH-terminal-JRk84c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Terminal%20Fundamentals-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Terminal Fundamentals"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-terminal-Mf583P" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Terminal%20Version%20Control-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Terminal Version Control"></a>
+        <a href="https://coddy.tech/certifications/BDLomH-path-software_engineer" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Software%20Engineer%20Learning%20Path-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Software Engineer Learning Path"></a>
+      </div>
+
+      <h2>Cognitive Class Certificates — Yevhen Ivashchenko</h2>
+      <div class="badges">
+        <a href="https://courses.cognitiveclass.ai/certificates/6ef12fe29b254cfa8d40b9e815b4bb6b" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-Deep%20Learning%20Fundamentals-blue?style=flat-square&logo=ibm" alt="Deep Learning Fundamentals"></a>
+        <a href="https://courses.cognitiveclass.ai/certificates/18cb54e542ea46ceb20af75589d3353a" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-Statistics%20101-blue?style=flat-square&logo=ibm" alt="Statistics 101"></a>
+        <a href="https://courses.cognitiveclass.ai/certificates/1b8593c713804958bf30dd231a30959c" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-Machine%20Learning%20--%20Dimensionality%20Reduction-blue?style=flat-square&logo=ibm" alt="Machine Learning - Dimensionality Reduction"></a>
+        <a href="https://courses.cognitiveclass.ai/certificates/12c1f9ed356543d1a9e5f1937651ae5d" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-Data%20Science%20101-blue?style=flat-square&logo=ibm" alt="Data Science 101"></a>
+        <a href="https://courses.cognitiveclass.ai/certificates/ef65716133794b63a49afbe1121fffe1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-R%20for%20Data%20Science-blue?style=flat-square&logo=ibm" alt="R for Data Science"></a>
+        <a href="https://courses.cognitiveclass.ai/certificates/e17b495f0e984d23b222f39262c1b5b0" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-Machine%20Learning%20with%20R-blue?style=flat-square&logo=ibm" alt="Machine Learning with R"></a>
+        <a href="https://courses.cognitiveclass.ai/certificates/fa7980bb74774a678dd7287cd0dc25cf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-SQL%20and%20Relational%20Databases%20101-blue?style=flat-square&logo=ibm" alt="SQL and Relational Databases 101"></a>
+      </div>
+
+      <h2>English Certificates</h2>
+      <div class="badges">
+        <a href="https://pulse.transparent.com/english/result/78cfe-13a54075f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Transparent_PULSE-120_%2F_120_(Basic)-blue?style=flat-square" alt="Transparent PULSE 120 / 120 (Basic)"></a>
+        <a href="https://pulse.transparent.com/english/result/deep/b07-791ca4bf" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Transparent_PULSE-120_%2F_120_(Perfect)-blue?style=flat-square" alt="Transparent PULSE 120 / 120 (Perfect)"></a>
+        <a href="https://teacherrecord.com/checking/TR3186145731" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Teacher_Record-120--Hour_TEFL_Certificate_%282026%29-blue?style=flat-square" alt="120-Hour TEFL Certificate (2026)"></a>
+        <a href="https://drive.google.com/file/d/1O_y60Yom7vymZyqP1_ncv-G1HPsLhfyZ/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/NILE-Teaching_Skills_%26_Language_%282026%29-blue?style=flat-square" alt="NILE Teaching Skills & Language (2026)"></a>
+        <a href="https://pulse.transparent.com/english/result/7823e-13c3c509f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Transparent_PULSE-115_/_120_(2026)-blue?style=flat-square" alt="Transparent PULSE Test of English (2026)"></a>
+        <a href="https://cert.efset.org/axACmX" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/EF%20SET-C2%20Proficient%20(2026)-blue?style=flat-square" alt="EF SET C2 Proficient (2026)"></a>
+        <a href="https://navigatr.app/profile/21639/yevhen-ivashchenko/badge/4561/how-to-learn-a-language" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/OpenLearn-How_to_Learn_a_Language-blue?style=flat-square&logo=open-access" alt="How to Learn a Language"></a>
+        <a href="https://navigatr.app/profile/21639/yevhen-ivashchenko/badge/4556/teaching-mathematics" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/OpenLearn-Teaching_Mathematics-blue?style=flat-square&logo=open-access" alt="Teaching Mathematics"></a>
+        <a href="https://www.credly.com/earner/earned/badge/4d21a677-ea22-42f4-a677-55f26f1aaf3a" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cisco_Networking_Academy-English_for_IT_1_(2026)-blue?style=flat-square" alt="English for IT 1"></a>
+        <a href="https://www.credly.com/earner/earned/badge/62a29d90-9876-4b0e-9f2f-3e3b080e1476" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cisco_Networking_Academy-English_for_IT_2_(2026)-blue?style=flat-square" alt="English for IT 2"></a>
+        <a href="https://drive.google.com/file/d/10nifYBs1Dfi2tc1eYDNoHcP0N1WkzGyh/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Englishdom-Business_English_(2026)-blue?style=flat-square" alt="Business English"></a>
+        <a href="https://drive.google.com/file/d/1ZZb9cAvt42NvIyqC_Rco5hz3L-gIJ-eY/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Englishdom-IT_English_(2026)-blue?style=flat-square" alt="IT English"></a>
+        <a href="https://drive.google.com/file/d/1JKWjRL1U79ZAeRsdYVJvo_dXK7UIo34C/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Englishdom-English_for_marketing_(2026)-blue?style=flat-square" alt="English for marketing"></a>
+        <a href="https://docs.uniathena.com/prod/course/certificate/1075_1780002024_certificate.jpg" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/UniAthena-Fundamentals_of_English_grammar_(2026)-blue?style=flat-square" alt="Fundamentals of English grammar"></a>
+        <a href="https://drive.google.com/file/d/1pgaUzazeoxyVO_q7NbWcEXo64kLOg_Ke/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Saylor_Academy-ESL005_Business_Proficient_English_(2026)-blue?style=flat-square" alt="ESL005 Business-Proficient English"></a>
+        <a href="https://drive.google.com/file/d/1jBIaQJxI95yPbjJys97b1l9u7HXf9qaj/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Saylor_Academy-ESL004_Advanced_English_(2026)-blue?style=flat-square" alt="ESL004 Advanced English"></a>
+        <a href="https://drive.google.com/file/d/1Pj56djRStilm3ikKUcBezzFlWIeLzKDf/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Saylor_Academy-ESL003_Upper_Intermediate_English_(2026)-blue?style=flat-square" alt="ESL003 Upper-Intermediate English"></a>
+        <a href="https://drive.google.com/file/d/1ftzS5UC9qqmbN5FKV3dnQtfTpFSYDZAN/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Saylor_Academy-ESL002_Intermediate_English_(2026)-blue?style=flat-square" alt="ESL002 Intermediate English"></a>
+        <a href="https://drive.google.com/file/d/1-Ex8OCu6cOifZaPNjwMgYVas3FqgdomB/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-Business_English_(2026)-orange?style=flat-square" alt="Business English"></a>
+        <a href="https://drive.google.com/file/d/14IZKO3FJWlZqWH1dS2UCUnFU3DHQG5Sh/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cursa-English_Advanced_Vocabulary_C1--C2_(2026)-orange?style=flat-square" alt="English Advanced Vocabulary C1-C2"></a>
+        <a href="https://drive.google.com/file/d/156JnKT8Kt2OMfE-14kPmc8mM-eA7osp0/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cursa-Intermediate_English_B1_Everyday_Communication_(2026)-orange?style=flat-square" alt="Intermediate English B1"></a>
+        <a href="https://drive.google.com/file/d/1kOgJFSpiuELimYO9zdfs0shgm-Dzlmev/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cursa-Intermediate_English_B2_Professional_Communication_(2026)-orange?style=flat-square" alt="Intermediate English B2"></a>
+        <a href="https://drive.google.com/file/d/1-ltBdu7QH8-ZNFPYvCysDoedJzhX37n3/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cursa-English_intermediate_level_(2025)-orange?style=flat-square" alt="English intermediate level"></a>
+        <a href="https://drive.google.com/file/d/1QNiySiOJrs6a24jZZnENHGeBLjnZ2onc/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cursa-Prepare_for_TOEFL_exam_(2025)-orange?style=flat-square" alt="Prepare for TOEFL exam"></a>
+        <a href="https://drive.google.com/file/d/1CJXphruqNfYwGiqU8Qt-G8zeZUztVk1X/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cursa-IELTS_English_Exam_Lessons_(2025)-orange?style=flat-square" alt="IELTS English Exam Lessons"></a>
+        <a href="https://drive.google.com/file/d/15JDETfek3TGZe6D3yKQFoUy_7r9HviO8/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_media_literacy_(2024)-orange?style=flat-square" alt="English for media literacy"></a>
+        <a href="https://drive.google.com/file/d/1buQV7iPVx0facKt7F_gJ9MvMOsn0l5UP/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_business_and_entrepreneurship_(2024)-orange?style=flat-square" alt="English for business and entrepreneurship"></a>
+        <a href="https://drive.google.com/file/d/1ZVHzlcmU7frRf_mZoD3BpYES2er79inC/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_journalists_(2024)-orange?style=flat-square" alt="English for journalists"></a>
+        <a href="https://drive.google.com/file/d/1ZfjpUX98wVqUJQ9r4BLIa4w9K7Xag5LF/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_STEM_(2024)-orange?style=flat-square" alt="English for STEM"></a>
+        <a href="https://drive.google.com/file/d/1E4p8zNYePrFusElYert5LBfJZVh7_xKJ/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_career_development_(2024)-orange?style=flat-square" alt="English for career development"></a>
+        <a href="https://drive.google.com/file/d/1xaQCcxtgfhZjjaPscbIifpf0ZYOqopCQ/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_beginners_Elementary_level_(2024)-orange?style=flat-square" alt="English for beginners"></a>
+      </div>
+
+      <h2>HubSpot Academy</h2>
+      <div class="hubspot-grid">
+        <a href="https://app-eu1.hubspot.com/academy/achievements/037j6w08/en/1/yevhen-ivashchenko/aeo-fundamentals" target="_blank" rel="noopener">
+          <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/90d6b60c748e4b2397f360cddac3d05a.png" alt="HubSpot AEO Fundamentals">
+        </a>
+        <a href="https://app-eu1.hubspot.com/academy/achievements/b4dcg12q/en/1/yevhen-ivashchenko/hubspot-revenue-operations-certified" target="_blank" rel="noopener">
+          <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/7cd5270912f3436c86befa38eac0c9b4.png" alt="HubSpot Revenue Operations Certified">
+        </a>
       </div>
     </section>
   </main>
