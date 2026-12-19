@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yevhen Ivashchenko</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555555;
+      --link: #0056b3;
+      --link-hover: #003d80;
+      --border: #e5e5e5;
+      --badge-bg: #f4f4f5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --text: #e5e5e5;
+        --muted: #a1a1aa;
+        --link: #60a5fa;
+        --link-hover: #93c5fd;
+        --border: #27272a;
+        --badge-bg: #1f1f23;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--link-hover);
+      text-decoration: underline;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .header-info h1 {
+      font-size: 26px;
+      font-weight: 600;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 34px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .year {
+      font-weight: 600;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 6px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 12.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 12px 24px;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 560px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .avatar {
+        width: 96px;
+        height: 96px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <!-- Замени src на путь к своей аватарке, например: avatar.jpg -->
+    <img src="https://github.com/yevhenivashchenko.png" alt="Yevhen Ivashchenko" class="avatar">
+    <div class="header-info">
+      <h1>Yevhen Ivashchenko</h1>
+      <p class="subtitle">Software Engineering Mentor · Data Science &amp; ML · Competitive Programming</p>
+      <div class="links">
+        <a href="https://github.com/yevhenivashchenko" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener">HackerRank</a>
+        <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener">CodeChef</a>
+        <a href="mailto:your@email.com">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p>
+        I am a programming teacher, mentor, and engineer based in Ukraine. I focus on software engineering,
+        data science, machine learning systems, and AI workflows (prompt engineering, agent skills, and MCP).
+        Previously, I worked as a game designer, brand identity designer, and UI/UX designer.
+      </p>
+      <p>
+        Every day I practice competitive programming and algorithmic problem-solving while building
+        personal ML pipelines and educational content on algorithms and data structures.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects &amp; Work</h2>
+      <ul>
+        <li>
+          <strong>TypeAI &amp; PredictR</strong> — personal engineering projects exploring AI systems and predictive modeling.
+        </li>
+        <li>
+          <strong>End-to-End ML Pipeline</strong> — Python machine learning workflow integrating NumPy, Pandas, Scikit-Learn, PyTorch, and TensorFlow.
+        </li>
+        <li>
+          <strong>Algorithms &amp; Data Structures Course</strong> — educational series and short-form explainers (starting with sorting algorithms like Bubble Sort).
+        </li>
+        <li>
+          <strong>Educational Platform Architecture</strong> — designing gamified learning loops, interactive code sandboxes, and verifiable skill transcripts.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Competitive Programming &amp; Stats</h2>
+      <ul>
+        <li><span class="year">LeetCode</span> 200+ active days streak; working toward Knight &amp; Guardian badges.</li>
+        <li><span class="year">HackerRank</span> Certifications in Software Engineer, Software Engineer Intern, and SQL (Advanced). Gold badge in SQL; Silver in 30 Days of Code.</li>
+        <li><span class="year">CodeChef</span> Diamond badge holder.</li>
+        <li><span class="year">HackerEarth</span> Global Level 7 (<em>Demigod</em>) &amp; Java badge.</li>
+        <li><span class="year">Coddy</span> Level 29 · 39-day streak · 46,260 XP · Elite League.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Selected Certifications</h2>
+      <div class="grid-2">
+        <ul>
+          <li><span class="year">2026</span> <strong>LangChain Academy</strong> — 13 certificates (LangChain, LangGraph, Deep/Ambient Agents, LangSmith).</li>
+          <li><span class="year">2026</span> <strong>IBM / Cognitive Class</strong> — Deep Learning Essentials, Statistics 101, Data Science 101, R &amp; SQL.</li>
+          <li><span class="year">2026</span> <strong>MongoDB University</strong> — 14 Credly badges (Vector Search, Schema Design, Aggregation, AI Agents).</li>
+          <li><span class="year">2026</span> <strong>The Linux Foundation</strong> — 10 Credly credentials (LFS101, LFS147, LFS157, LFS158, etc.).</li>
+        </ul>
+        <ul>
+          <li><span class="year">2026</span> <strong>EF SET English</strong> — CEFR C2 Proficient (75/100 overall; Reading 87/100).</li>
+          <li><span class="year">2026</span> <strong>Hugging Face</strong> — smol course (LLM Post Training: Unit 3 Preference Alignment).</li>
+          <li><span class="year">2026</span> <strong>FUN Open Badges</strong> — Machine Learning in Python with scikit-learn.</li>
+          <li><span class="year">2026</span> <strong>OpenLearn &amp; HP LIFE</strong> — 18 Statements of Participation &amp; Data Science certificate.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tech Stack</h2>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">R</span>
+        <span class="tag">SQL</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">Scikit-Learn</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">TensorFlow</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Kubernetes</span>
+        <span class="tag">AWS</span>
+        <span class="tag">Linux</span>
+        <span class="tag">REST API</span>
+        <span class="tag">MCP</span>
+        <span class="tag">Git</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Yevhen Ivashchenko</span>
+    <span>Minimalist HTML/CSS · Hosted on GitHub Pages</span>
+  </footer>
+
+</body>
+</html>
