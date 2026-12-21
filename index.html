@@ -12,7 +12,9 @@
       --link: #0056b3;
       --link-hover: #003d80;
       --border: #e5e5e5;
+      --thick-border: #1a1a1a;
       --badge-bg: #f4f4f5;
+      --card-bg: #fafafa;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -23,7 +25,9 @@
         --link: #60a5fa;
         --link-hover: #93c5fd;
         --border: #27272a;
+        --thick-border: #e5e5e5;
         --badge-bg: #1f1f23;
+        --card-bg: #16161a;
       }
     }
 
@@ -36,7 +40,7 @@
       line-height: 1.6;
       color: var(--text);
       background-color: var(--bg);
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       padding: 40px 20px 80px;
       font-size: 15px;
@@ -45,6 +49,7 @@
     a {
       color: var(--link);
       text-decoration: none;
+      word-break: break-word;
     }
 
     a:hover {
@@ -56,7 +61,7 @@
       display: flex;
       align-items: center;
       gap: 24px;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
 
     .avatar {
@@ -88,10 +93,46 @@
       font-size: 14px;
     }
 
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 28px;
+      padding: 10px 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .nav-tabs a {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .nav-tabs a:hover {
+      background: var(--badge-bg);
+      text-decoration: none;
+    }
+
+    .pillar-title {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 36px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--thick-border);
+    }
+
+    .pillar-title:first-child {
+      margin-top: 8px;
+    }
+
     h2 {
       font-size: 18px;
       font-weight: 600;
-      margin: 34px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
     }
@@ -99,7 +140,7 @@
     h3 {
       font-size: 15.5px;
       font-weight: 600;
-      margin: 22px 0 10px;
+      margin: 20px 0 10px;
       color: var(--text);
     }
 
@@ -122,8 +163,52 @@
 
     hr {
       border: 0;
-      border-top: 1px solid var(--border);
       margin: 24px 0;
+    }
+
+    hr.divider-thin {
+      border-top: 1px solid var(--border);
+      margin: 22px 0;
+    }
+
+    hr.divider-thick {
+      border-top: 4px solid var(--thick-border);
+      margin: 44px 0 36px;
+      border-radius: 2px;
+      opacity: 0.9;
+    }
+
+    .resume-meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .entry-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      margin-bottom: 4px;
+    }
+
+    .entry-title {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .entry-period {
+      color: var(--muted);
+      font-size: 13.5px;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 8px;
     }
 
     .badges {
@@ -183,6 +268,11 @@
         width: 96px;
         height: 96px;
       }
+      .entry-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
     }
   </style>
 </head>
@@ -193,26 +283,247 @@
     <img src="https://github.com/yevhenivashchenko.png" alt="Yevhen Ivashchenko" class="avatar">
     <div class="header-info">
       <h1>Yevhen Ivashchenko</h1>
-      <p class="subtitle">Data Scientist · Machine Learning Engineer · Software Engineering Mentor</p>
+      <p class="subtitle">Data Science · ML Engineer · Software Engineering | Competitive Programming &amp; Algorithmic Olympiads | Kaggle grandmaster</p>
       <div class="links">
+        <a href="https://www.linkedin.com/in/yevhen-ivashchenko-588525369" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://stackoverflow.com/users/28111632/yevhen-ivashchenko" target="_blank" rel="noopener">Stack Overflow</a>
         <a href="https://github.com/yevhenivashchenko" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.hackerearth.com/@yevhenivashchenko7/" target="_blank" rel="noopener">HackerEarth</a>
         <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener">HackerRank</a>
         <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener">LeetCode</a>
         <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener">CodeChef</a>
-        <a href="mailto:your@email.com">Email</a>
+        <a href="mailto:yevhenivashchenko@gmail.com">Email</a>
       </div>
     </div>
   </header>
 
+  <nav class="nav-tabs" aria-label="Main sections">
+    <a href="#resume">1. Resume</a>
+    <a href="#education">2. Education</a>
+    <a href="#other-activities">3. Other activities</a>
+  </nav>
+
   <main>
-    <section>
+
+    <!-- ===================================================================== -->
+    <!-- TITLE 1: RESUME                                                     -->
+    <!-- ===================================================================== -->
+    <section id="resume">
+      <h1 class="pillar-title">Resume</h1>
+
+      <div class="resume-meta">
+        <div><strong>Yevhen Ivashchenko</strong></div>
+        <div>Data Science | ML Engineer | Software Engineering | Competitive Programming &amp; Algorithmic Olympiads | Kaggle grandmaster</div>
+        <div>Ukraine, Kyiv city · 093 268 8237 · <a href="mailto:yevhenivashchenko@gmail.com">yevhenivashchenko@gmail.com</a></div>
+        <div>
+          <a href="https://www.linkedin.com/in/yevhen-ivashchenko-588525369" target="_blank" rel="noopener">https://www.linkedin.com/in/yevhen-ivashchenko-588525369</a>
+          |
+          <a href="https://stackoverflow.com/users/28111632/yevhen-ivashchenko" target="_blank" rel="noopener">https://stackoverflow.com/users/28111632/yevhen-ivashchenko</a>
+          | YouTube
+        </div>
+      </div>
+
+      <hr class="divider-thin">
+
+      <h2>SUMMARY</h2>
+      <p>
+        At the beginning of my journey, I explored various programming languages, platforms, and technologies to understand software development fundamentals and find my professional direction. Over time, I became interested in combining Data Science, machine learning, and AI with software engineering, including model development, training, fine-tuning, configuration, optimization, and maintenance. This led me to the intersection of Data Science, Machine Learning Engineering, and AI Engineering, where programming serves as the foundation for working with data, developing algorithms, and building complete AI-powered solutions.
+      </p>
+
+      <hr class="divider-thin">
+
+      <h2>EXPERIENCE</h2>
+      <ul>
+        <li>Volunteer contributions to bigtech and open source projects and repositories: <a href="https://github.com/yevhenivashchenko" target="_blank" rel="noopener">https://github.com/yevhenivashchenko</a></li>
+        <li>
+          Problem-solving and algorithmic practice:
+          <a href="https://coddy.tech/user/yevhenivashchenko?via=share_profile" target="_blank" rel="noopener">https://coddy.tech/user/yevhenivashchenko?via=share_profile</a>
+          <a href="https://www.hackerearth.com/@yevhenivashchenko7/" target="_blank" rel="noopener">www.hackerearth.com/@yevhenivashchenko7</a>
+          <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener">https://www.hackerrank.com/profile/yevhenivashchen1</a>
+          <a href="https://www.codewars.com/users/yevhenivashchenko" target="_blank" rel="noopener">https://www.codewars.com/users/yevhenivashchenko</a>
+        </li>
+      </ul>
+
+      <div class="entry-row">
+        <span class="entry-title">Self-Employed / Leather Craft Entrepreneur</span>
+        <span class="entry-period">Mar 2021 – Mar 2024 · 3 yrs 1 mo</span>
+      </div>
+
+      <div class="entry-row">
+        <span class="entry-title">Founder &amp; Leather Craft Artisan</span>
+        <span class="entry-period">Mar 2021 – Mar 2024 · 3 yrs 1 mo</span>
+      </div>
+      <ul>
+        <li><strong>Product &amp; Craftsmanship:</strong> Designed and manufactured custom leather goods using premium materials and hand-stitching techniques.</li>
+        <li><strong>Business Operations &amp; E-Commerce:</strong> Managed end-to-end business, inventory, and order fulfillment while driving D2C sales via optimized digital storefronts.</li>
+      </ul>
+
+      <div class="entry-row">
+        <span class="entry-title">Creative Sabbatical &amp; Independent ProjectsUI/UX &amp; Game Design Sabbatical</span>
+        <span class="entry-period">Feb 2020 – Feb 2021 · 1 yr 1 mo</span>
+      </div>
+      <ul>
+        <li><strong>UI/UX Design:</strong> Researched user behavior to design intuitive interface prototypes, user flows, and high-fidelity visual concepts.</li>
+        <li><strong>Game &amp; Narrative Design:</strong> Built immersive game environments and world lore, combining level design, spatial pacing, and branching storylines.</li>
+      </ul>
+
+      <div class="entry-row">
+        <span class="entry-title">JSC Oschadbank</span>
+        <span class="entry-period">Jul 2018 – Jan 2020</span>
+      </div>
+
+      <div class="entry-row">
+        <span class="entry-title">Head Economist | Shovkovychna Branch, Kyiv</span>
+        <span class="entry-period">Jul 2019 – Jan 2020 · 7 mos</span>
+      </div>
+      <ul>
+        <li><strong>Financial Analysis &amp; Risk Mitigation:</strong> Optimized capital allocation and mitigated operational risks by developing statistical and probabilistic forecasting models for key economic trends.</li>
+        <li><strong>Strategic Decision Support:</strong> Enhanced strategic decision-making processes through comprehensive financial analysis and operational metric evaluations.</li>
+      </ul>
+
+      <div class="entry-row">
+        <span class="entry-title">Bank Administrator | Gulliver Mall Branch, Kyiv</span>
+        <span class="entry-period">Jul 2018 – Jun 2019 · 1 yr</span>
+      </div>
+      <ul>
+        <li><strong>Workflow Automation:</strong> Reduced manual processing time and streamlined analytical workflows by automating recurring financial reporting tasks.</li>
+        <li><strong>Reporting Accuracy:</strong> Improved financial reporting precision across complex datasets by implementing advanced data analytics and quantitative methods.</li>
+      </ul>
+
+      <hr class="divider-thin">
+
+      <h2>PROJECTS</h2>
+
+      <div class="entry-row">
+        <span class="entry-title">ML &amp; Deep Learning Data Pipeline</span>
+        <span class="entry-period">Nov 2026 – Dec 2026</span>
+      </div>
+      <ul>
+        <li>Project Link: <a href="https://coddy.tech/public/project/GPyEoE26duSzZIAAgOFu" target="_blank" rel="noopener">https://coddy.tech/public/project/GPyEoE26duSzZIAAgOFu</a></li>
+        <li>Built a modular Python ML/DL pipeline (config.py, data_pipeline.py, models.py, main.py) across NumPy, Pandas, Scikit-Learn, PyTorch, and TensorFlow with IQR clipping, imputation, scaling, and one-hot encoding, enabling reliable tabular preprocessing, training, and evaluation even in lightweight sandboxes via automatic NumPy/Pandas fallbacks (Logistic Regression &amp; 2-layer MLP).</li>
+        <li>Tabular ML workflows often break in sandboxed environments missing heavy libraries. Engineered a clean multi-module pipeline with unified inference/metrics and sandbox detection/fallback, delivering consistent preprocessing and model execution across full and lightweight runtimes.</li>
+      </ul>
+
+      <div class="entry-row">
+        <span class="entry-title">ML &amp; Deep Learning Data Pipeline Hub</span>
+        <span class="entry-period">Nov 2026 – Dec 2026</span>
+      </div>
+      <ul>
+        <li>
+          GitHub: <a href="https://github.com/yevhenivashchenko/ml-dl-pipeline-hf-hub" target="_blank" rel="noopener">https://github.com/yevhenivashchenko/ml-dl-pipeline-hf-hub</a> ·
+          Hugging Face Profile/Collection: <a href="https://huggingface.co/YevhenIvashchenko" target="_blank" rel="noopener">https://huggingface.co/YevhenIvashchenko</a>
+        </li>
+        <li>Multi-layered ML &amp; DL pipeline (Python, NumPy, Pandas, Scikit-Learn, PyTorch, TensorFlow) expanding the base Coddy project with automated preprocessing, drift checks, pure NumPy/Pandas fallback (LogReg ROC-AUC 0.7696 / F1 0.7736; MLP ROC-AUC 0.7499 / F1 0.7729), and Hugging Face Hub sync.</li>
+      </ul>
+
+      <hr class="divider-thin">
+
+      <h2>AWARDS</h2>
+      <ul>
+        <li>CodeChef: <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener">https://www.codechef.com/users/yevhenivashche</a></li>
+        <li>LeetCode: <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener">https://leetcode.com/u/yevhenivashchenko/</a></li>
+        <li>Kaggle: <a href="https://www.kaggle.com/yevhenivashchenko" target="_blank" rel="noopener">https://www.kaggle.com/yevhenivashchenko</a></li>
+        <li>AtCoder: <a href="https://atcoder.jp/users/yevhenivashchenk" target="_blank" rel="noopener">https://atcoder.jp/users/yevhenivashchenk</a></li>
+      </ul>
+
+      <hr class="divider-thin">
+
+      <h2>CERTIFICATIONS</h2>
+
+      <h3>Anthropic Academy</h3>
+      <ul>
+        <li>Model Context Protocol: Advanced Topics — <a href="https://verify.skilljar.com/c/8s6jnei86c9d" target="_blank" rel="noopener">https://verify.skilljar.com/c/8s6jnei86c9d</a></li>
+      </ul>
+
+      <h3>Hugging Face</h3>
+      <ul>
+        <li>Fundamentals of LLMs — <a href="https://drive.google.com/file/d/1ebbEXmRFNe1lGo2rmPN9g-yyZmuMlXK7/view?usp=drive_link" target="_blank" rel="noopener">https://drive.google.com/file/d/1ebbEXmRFNe1lGo2rmPN9g-yyZmuMlXK7/view?usp=drive_link</a></li>
+        <li>Fine-tuning Language Models — <a href="https://drive.google.com/file/d/1RROov1Cd-ursUOl61zZfB8v0pEs7W9zA/view?usp=drive_link" target="_blank" rel="noopener">https://drive.google.com/file/d/1RROov1Cd-ursUOl61zZfB8v0pEs7W9zA/view?usp=drive_link</a></li>
+      </ul>
+
+      <h3>The Linux Foundation</h3>
+      <ul>
+        <li>LFS116: PyTorch and Deep Learning for Decision Makers - Credential ID 567989d6-ab46-49a8-a466-5ce6713b5b53 — <a href="https://www.credly.com/badges/567989d6-ab46-49a8-a466-5ce6713b5b53/public_url" target="_blank" rel="noopener">https://www.credly.com/badges/567989d6-ab46-49a8-a466-5ce6713b5b53/public_url</a></li>
+      </ul>
+
+      <h3>Kaggle</h3>
+      <ul>
+        <li>Advanced SQL (Kaggle, 2026 y. - core) — <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/advanced-sql" target="_blank" rel="noopener">https://www.kaggle.com/learn/certification/yevhenivashchenko/advanced-sql</a></li>
+        <li>Intermediate Machine Learning (Kaggle, 2026 y. - core) — <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/intermediate-machine-learning" target="_blank" rel="noopener">https://www.kaggle.com/learn/certification/yevhenivashchenko/intermediate-machine-learning</a></li>
+        <li>Data Cleaning (Kaggle, 2026 y. - core) — <a href="https://www.kaggle.com/learn/certification/yevhenivashchenko/data-cleaning" target="_blank" rel="noopener">https://www.kaggle.com/learn/certification/yevhenivashchenko/data-cleaning</a></li>
+      </ul>
+
+      <h3>HackerRank</h3>
+      <ul>
+        <li>Problem Solving (Intermediate) (HackerRank, 2026 y.) — <a href="https://www.hackerrank.com/certificates/7843c637b0be" target="_blank" rel="noopener">https://www.hackerrank.com/certificates/7843c637b0be</a></li>
+        <li>
+          Full list: <a href="https://notion.site/your-page" target="_blank" rel="noopener">https://notion.site/your-page</a> или More certifications: <a href="https://www.notion.so/More-certifications-33b1f4966a5e809ca6bf8b966fc6fa1?source=copy_link" target="_blank" rel="noopener">https://www.notion.so/More-certifications-33b1f4966a5e809ca6bf8b966fc6fa1?source=copy_link</a>
+        </li>
+      </ul>
+
+      <hr class="divider-thin">
+
+      <h2>SKILLS &amp; LANGUAGE</h2>
+      <ul>
+        <li><strong>Programming &amp; Engineering:</strong> Python (OOP, Clean Code, PEP's), R, SQL, REST API, FastAPI, MCP (Model Context Protocol)</li>
+        <li><strong>Machine Learning &amp; AI:</strong> Supervised &amp; Unsupervised Learning, Deep Learning, ML Algorithms, PyTorch, TensorFlow, Scikit-learn</li>
+        <li><strong>Data Science &amp; Analytics:</strong> Statistics, A/B Testing, Applied Mathematics, Pandas, NumPy</li>
+        <li><strong>Computer Science &amp; Architecture:</strong> System Design, Algorithms, Data Structures, OOP</li>
+        <li><strong>English:</strong> fluent, progressing from Upper-Intermediate (B2) to Advanced (C1) and (C2) in progress | native STEM/Business</li>
+        <li><strong>Ukraine:</strong> native</li>
+        <li>
+          <strong>EnglishTest - EF SET (EF Standard English Test):</strong> <a href="https://cert.efset.org/en/axACmX" target="_blank" rel="noopener">https://cert.efset.org/en/axACmX</a> - ID: axACmX - Total score: 75/100 (C2 Proficient), which corresponds to the C2 Proficient level on the CEFR scale. - Reading: 87 points (C2 Proficient). - Listening: 75 points (C2 Proficient). - Writing: 62 points (C1 Advanced). - Date of issue: September 13, 2026
+        </li>
+      </ul>
+    </section>
+
+    <hr class="divider-thick">
+
+    <!-- ===================================================================== -->
+    <!-- TITLE 2: EDUCATION                                                  -->
+    <!-- ===================================================================== -->
+    <section id="education">
+      <h1 class="pillar-title">Education</h1>
+
+      <div class="entry-row">
+        <span class="entry-title">Private Higher Education Establishment "European University"</span>
+        <span class="entry-period">2015 – 2017</span>
+      </div>
+      <div class="entry-sub">Master's Degree, Finance and Credit</div>
+
+      <hr class="divider-thin">
+
+      <div class="entry-row">
+        <span class="entry-title">Private Higher Education Establishment "European University"</span>
+        <span class="entry-period">2013 – 2015</span>
+      </div>
+      <div class="entry-sub">Bachelor's Degree, Finance and Credit</div>
+
+      <hr class="divider-thin">
+
+      <div class="entry-row">
+        <span class="entry-title">Business College of Private Higher Education Establishment "European University"</span>
+        <span class="entry-period">2010 – 2013</span>
+      </div>
+      <div class="entry-sub">Associate Degree (AD), Finance and Credit</div>
+    </section>
+
+    <hr class="divider-thick">
+
+    <!-- ===================================================================== -->
+    <!-- TITLE 3: OTHER ACTIVITIES                                           -->
+    <!-- ===================================================================== -->
+    <section id="other-activities">
+      <h1 class="pillar-title">Other activities</h1>
+
       <h2>Hi there 👋</h2>
       <div class="badges">
         <a href="https://www.codewars.com/users/yevhenivashchenko" target="_blank" rel="noopener">
           <img src="https://www.codewars.com/users/yevhenivashchenko/badges/large" alt="Codewars Profile">
         </a>
       </div>
+
+      <hr class="divider-thin">
 
       <h2>🚀 Bio &amp; Background</h2>
       <ul>
@@ -244,9 +555,9 @@
         <li><strong>Design &amp; Experience:</strong> Human-Centered Technology Enthusiast with experience in UI/UX, branding, identity systems, concept design, and game design, combining psychology and design thinking to create impactful user experiences.</li>
         <li><strong>Vision &amp; Innovation:</strong> Technology Visionary exploring the intersection of engineering, mathematics, AI, psychology, finance, design, and entrepreneurship to understand how emerging technologies transform industries and society.</li>
       </ul>
-    </section>
 
-    <section>
+      <hr class="divider-thin">
+
       <h2>🛠️ Tech Stack &amp; Tools</h2>
       <ul>
         <li><strong>Languages:</strong> Python, SQL, R, C++, Rust, Go, Ruby</li>
@@ -259,9 +570,9 @@
         <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Solved-2900%2F3991-FFA116?style=flat-square" alt="Solved Problems"></a>
         <a href="https://leetcode.com/u/yevhenivashchenko/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Max%20Streak-200%20Days-FFA116?style=flat-square" alt="Max Streak"></a>
       </div>
-    </section>
 
-    <section>
+      <hr class="divider-thin">
+
       <h2>🏆 HackerRank Certificates</h2>
       <div class="badges">
         <a href="https://www.hackerrank.com/certificates/30acbe4e5f5a" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HackerRank-Software_Engineer-2EC47A?style=flat-square&logo=HackerRank&logoColor=white" alt="Software Engineer Certificate"></a>
@@ -299,6 +610,8 @@
         <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/30%20Days%20of%20Code-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_(Gold)-F58800?style=flat-square&logo=HackerRank&logoColor=white" alt="30 Days of Code 5 Stars"></a>
         <a href="https://www.hackerrank.com/profile/yevhenivashchen1" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/10%20Days%20of%20Statistics-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_(Gold)-F58800?style=flat-square&logo=HackerRank&logoColor=white" alt="10 Days of Statistics 5 Stars"></a>
       </div>
+
+      <hr class="divider-thin">
 
       <h2>▣ Hugging Face Certificates</h2>
       <div class="badges">
@@ -340,6 +653,8 @@
         <img src="https://img.shields.io/badge/Java_language_Level_1-007396?style=flat-square&logo=java&logoColor=white" alt="Java language Level 1">
       </div>
 
+      <hr class="divider-thin">
+
       <h2>🏆 OpenAI Academy — Yevhen Ivashchenko</h2>
       <div class="badges">
         <a href="https://academy.openai.com/home/courses/my-courses" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/OpenAI-Academy-3776AB?style=flat-square&logo=openai" alt="OpenAI"></a>
@@ -380,6 +695,8 @@
         <a href="https://www.credly.com/badges/567989d6-ab46-49a8-a466-5ce6713b5b53/public_url" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-LFS116%3A%20PyTorch%20%26%20Deep%20Learning-blue?style=flat-square&logo=credly" alt="LFS116"></a>
       </div>
 
+      <hr class="divider-thin">
+
       <h2>CodeChef Badges &amp; Certificates</h2>
       <div class="badges">
         <a href="https://www.codechef.com/users/yevhenivashche" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Problem%20Solver--Diamond-blue?style=flat-square&logo=codechef&logoColor=white" alt="Problem Solver - Diamond Badge"></a>
@@ -398,6 +715,8 @@
         <a href="https://drive.google.com/file/d/1tlhqQq8Tac2HaFNJejhAfejuva7rNIcb/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-DSA%20with%20Python_95%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Data Structures and Algorithms with Python Skill Test"></a>
         <a href="https://drive.google.com/file/d/1cp2ogvW6t3_1IuBs6c1GUHWkeTrs_pTM/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CodeChef-Java_93%25-blue?style=flat-square&logo=codechef&logoColor=white" alt="Java Skill Test"></a>
       </div>
+
+      <hr class="divider-thin">
 
       <h2>🎓 University of Helsinki — Elements of AI</h2>
       <div class="badges">
@@ -432,6 +751,8 @@
         <a href="https://www.credly.com/badges/909ba0e8-b4d7-4daf-af1d-ecab57eb86b9" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Optimizing_Performance-blue?style=flat-square&logo=credly" alt="Optimizing Performance"></a>
         <a href="https://www.credly.com/badges/49170490-57f0-45d2-b820-948eb2f5bcea" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Credly-Search_with_MongoDB-blue?style=flat-square&logo=credly" alt="Search with MongoDB"></a>
       </div>
+
+      <hr class="divider-thin">
 
       <h2>LangChain Academy Certificates — Yevhen Ivashchenko</h2>
       <div class="badges">
@@ -477,6 +798,8 @@
         <a href="https://openbadgefactory.com/validator?id=8a68d57464d94c1ce7934b8a3bf66f6402edc591" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/FUN-Fondamentaux_pour_le_Big_Data_(2026)-0055A5?style=flat-square&logo=python&logoColor=white" alt="Fondamentaux pour le Big Data (2026)"></a>
         <a href="https://openbadgefactory.com/validator?id=fa21cceaf290e35318d291c194dfd57e23daef5f" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/FUN-Python_%3A_des_fondamentaux_aux_concepts_avanc%C3%A9s_(2026)-0055A5?style=flat-square&logo=python&logoColor=white" alt="Python : des fondamentaux aux concepts avancés du langage (2026)"></a>
       </div>
+
+      <hr class="divider-thin">
 
       <h2>Coddy Certificates — <a href="https://coddy.tech/user/yevhenivashchenko?via=share_profile" target="_blank" rel="noopener">Yevhen Ivashchenko</a></h2>
       <p class="subtitle">Level 34 · 50 Streak · 81,048 Total XP · Elite Current league</p>
@@ -543,6 +866,8 @@
         <a href="https://coddy.tech/certifications/BDLomH-path-software_engineer" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Coddy-Software%20Engineer%20Learning%20Path-blue?style=flat-square&logo=codeforces&logoColor=white" alt="Coddy Software Engineer Learning Path"></a>
       </div>
 
+      <hr class="divider-thin">
+
       <h2>Cognitive Class Certificates — Yevhen Ivashchenko</h2>
       <div class="badges">
         <a href="https://courses.cognitiveclass.ai/certificates/6ef12fe29b254cfa8d40b9e815b4bb6b" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Cognitive%20Class-Deep%20Learning%20Fundamentals-blue?style=flat-square&logo=ibm" alt="Deep Learning Fundamentals"></a>
@@ -588,6 +913,8 @@
         <a href="https://drive.google.com/file/d/1E4p8zNYePrFusElYert5LBfJZVh7_xKJ/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_career_development_(2024)-orange?style=flat-square" alt="English for career development"></a>
         <a href="https://drive.google.com/file/d/1xaQCcxtgfhZjjaPscbIifpf0ZYOqopCQ/view?usp=drive_link" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Prometheus-English_for_beginners_Elementary_level_(2024)-orange?style=flat-square" alt="English for beginners"></a>
       </div>
+
+      <hr class="divider-thin">
 
       <h2>HubSpot Academy</h2>
       <div class="hubspot-grid">
