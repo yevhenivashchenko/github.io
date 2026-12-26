@@ -1120,6 +1120,101 @@
   </ul>
 </section>
 
+<section class="books-section">
+  <h2 class="books-title">Books I've Read</h2>
+  <p class="books-subtitle">Programming, ML Engineering, and Data Science</p>
+
+  <article class="book-card">
+    <div class="book-cover">
+      <img src="./assets/books/pic_a47ea59f6aee8b0_1024x3000.webp" alt="Mathematics for Machine Learning">
+    </div>
+    <div class="book-info">
+      <h3 class="book-name">Mathematics for Machine Learning</h3>
+      <p class="book-authors">Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong</p>
+      <p class="book-description">
+        A foundational textbook that bridges the gap between higher mathematics and practical machine learning.
+        The book systematically covers linear algebra, analytic geometry, matrix decompositions, vector calculus,
+        probability theory, and optimization, and then demonstrates how these tools underpin four core ML algorithms:
+        linear regression, principal component analysis (PCA), Gaussian mixture models (GMM), and support vector machines (SVM).
+      </p>
+    </div>
+  </article>
+</section>
+
+<style>
+  .books-section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  .books-title {
+    font-size: 2rem;
+    margin-bottom: 6px;
+  }
+
+  .books-subtitle {
+    font-size: 1.05rem;
+    color: #6b7280;
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
+
+  .book-card {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+  }
+
+  .book-cover img {
+    width: 150px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    display: block;
+  }
+
+  .book-info {
+    flex: 1;
+  }
+
+  .book-name {
+    font-size: 1.35rem;
+    margin: 0 0 6px 0;
+  }
+
+  .book-authors {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151;
+    margin: 0 0 12px 0;
+  }
+
+  .book-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #4b5563;
+    margin: 0;
+  }
+
+  @media (max-width: 640px) {
+    .book-card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .book-cover img {
+      width: 180px;
+    }
+  }
+</style>
+
   
   <footer>
     <span>© 2026 Yevhen Ivashchenko</span>
